@@ -13,7 +13,6 @@ A B2B service provider receives new-customer requests through email. Teams manua
 
 **Suggested GitHub topics:** `business-analysis`, `customer-onboarding`, `process-automation`, `workflow-design`, `requirements-gathering`, `user-stories`, `acceptance-criteria`, `uat`, `business-process-management`, `process-improvement`, `business-analyst`, `automation`
 
-## 
 ## Proposed workflow
 Request submitted → completeness check → review / verification → approval or clarification → authorised customer record creation → confirmation and hand-off.
 
