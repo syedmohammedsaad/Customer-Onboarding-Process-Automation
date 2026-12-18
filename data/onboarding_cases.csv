@@ -1,0 +1,13 @@
+case_id,customer_type,submitted_date,completeness_status,review_status,clarification_required,approval_status,record_created_date,channel
+ONB-2001,SMB,2026-03-02,Complete,In Review,No,Approved,2026-03-04,Web Form
+ONB-2002,Enterprise,2026-03-02,Incomplete,Awaiting Customer,Yes,Pending,,Email
+ONB-2003,SMB,2026-03-03,Complete,In Review,No,Rejected,,Web Form
+ONB-2004,Mid-Market,2026-03-04,Complete,Approved,No,Approved,2026-03-08,Partner
+ONB-2005,SMB,2026-03-05,Incomplete,Awaiting Customer,Yes,Pending,,Email
+ONB-2006,Enterprise,2026-03-06,Complete,In Review,No,Pending,,Web Form
+ONB-2007,Mid-Market,2026-03-07,Complete,Approved,No,Approved,2026-03-10,Partner
+ONB-2008,SMB,2026-03-08,Complete,In Review,No,Approved,2026-03-11,Web Form
+ONB-2009,Enterprise,2026-03-09,Incomplete,Awaiting Customer,Yes,Pending,,Email
+ONB-2010,SMB,2026-03-10,Complete,Approved,No,Approved,2026-03-12,Web Form
+ONB-2011,Mid-Market,2026-03-11,Complete,In Review,No,Pending,,Partner
+ONB-2012,SMB,2026-03-12,Incomplete,Awaiting Customer,Yes,Pending,,Email
